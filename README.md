@@ -35,6 +35,7 @@ This process will use a bot to send you notifications
    ![Image](/images/username.jpg "Username")
 
 4. Then Telegram will return a token to use the HTTP API
+   
    ![Image](/images/u_token_1.PNG "Token")
    ![Image](/images/u_token_2.PNG "Token 2")
 
