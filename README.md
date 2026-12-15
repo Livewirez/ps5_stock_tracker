@@ -36,7 +36,7 @@ This process will use a bot to send you notifications
 
 4. Then Telegram will return a token to use the HTTP API
    ![Image](/images/u_token_1.PNG "Token")
-    ![Image](/images/u_token_2.PNG "Token 2")
+   ![Image](/images/u_token_2.PNG "Token 2")
 
 6. Get the Chat ID
    - Search Telegram for **@userinfobot** or **@getidsbot**, open the chat, and tap Start (or send /start). It replies with your numeric ID.
